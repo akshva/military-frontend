@@ -1,0 +1,233 @@
+/* Custom olive green color palette override for Bootstrap */
+:root {
+  /* Primary - Olive Green */
+  --bs-primary: #6B8E23;
+  --bs-primary-rgb: 107, 142, 35;
+  --bs-primary-text-emphasis: #2d3a0f;
+  --bs-primary-bg-subtle: #e8edd8;
+  --bs-primary-border-subtle: #d1dbb1;
+  
+  /* Success - Forest Green (complements olive) */
+  --bs-success: #4a7c3a;
+  --bs-success-rgb: 74, 124, 58;
+  --bs-success-text-emphasis: #1e3118;
+  --bs-success-bg-subtle: #dde8d9;
+  --bs-success-border-subtle: #bbd1b3;
+  
+  /* Info - Sage Green-Teal (muted blue-green) */
+  --bs-info: #5a8a7a;
+  --bs-info-rgb: 90, 138, 122;
+  --bs-info-text-emphasis: #243732;
+  --bs-info-bg-subtle: #d9e6e2;
+  --bs-info-border-subtle: #b3cdc5;
+  
+  /* Warning - Amber/Golden (complements olive) */
+  --bs-warning: #b8860b;
+  --bs-warning-rgb: 184, 134, 11;
+  --bs-warning-text-emphasis: #4a3605;
+  --bs-warning-bg-subtle: #f5ead0;
+  --bs-warning-border-subtle: #ebd5a1;
+  
+  /* Danger - Terracotta/Muted Red (complements olive) */
+  --bs-danger: #a0522d;
+  --bs-danger-rgb: 160, 82, 45;
+  --bs-danger-text-emphasis: #402112;
+  --bs-danger-bg-subtle: #f0ddd3;
+  --bs-danger-border-subtle: #e1bba7;
+  
+  /* Secondary - Muted Gray (neutral) */
+  --bs-secondary: #6c757d;
+  --bs-secondary-rgb: 108, 117, 125;
+}
+
+/* Primary Color Styles */
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #6B8E23;
+  --bs-btn-border-color: #6B8E23;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #556B2F;
+  --bs-btn-hover-border-color: #4a5a28;
+  --bs-btn-focus-shadow-rgb: 107, 142, 35;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #4a5a28;
+  --bs-btn-active-border-color: #3d4a20;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #6B8E23;
+  --bs-btn-disabled-border-color: #6B8E23;
+}
+
+.bg-primary {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-primary-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.text-primary {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity)) !important;
+}
+
+.border-primary {
+  --bs-border-opacity: 1;
+  border-color: rgba(var(--bs-primary-rgb), var(--bs-border-opacity)) !important;
+}
+
+/* Success Color Styles */
+.btn-success {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #4a7c3a;
+  --bs-btn-border-color: #4a7c3a;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #3d6530;
+  --bs-btn-hover-border-color: #355929;
+  --bs-btn-focus-shadow-rgb: 74, 124, 58;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #355929;
+  --bs-btn-active-border-color: #2d4c23;
+}
+
+.bg-success {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-success-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.text-success {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-success-rgb), var(--bs-text-opacity)) !important;
+}
+
+.border-success {
+  --bs-border-opacity: 1;
+  border-color: rgba(var(--bs-success-rgb), var(--bs-border-opacity)) !important;
+}
+
+/* Info Color Styles */
+.btn-info {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #5a8a7a;
+  --bs-btn-border-color: #5a8a7a;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #4a7163;
+  --bs-btn-hover-border-color: #406156;
+  --bs-btn-focus-shadow-rgb: 90, 138, 122;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #406156;
+  --bs-btn-active-border-color: #365149;
+}
+
+.bg-info {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-info-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.text-info {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-info-rgb), var(--bs-text-opacity)) !important;
+}
+
+.border-info {
+  --bs-border-opacity: 1;
+  border-color: rgba(var(--bs-info-rgb), var(--bs-border-opacity)) !important;
+}
+
+/* Warning Color Styles */
+.btn-warning {
+  --bs-btn-color: #000;
+  --bs-btn-bg: #b8860b;
+  --bs-btn-border-color: #b8860b;
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: #9d7209;
+  --bs-btn-hover-border-color: #926608;
+  --bs-btn-focus-shadow-rgb: 184, 134, 11;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: #926608;
+  --bs-btn-active-border-color: #875b07;
+}
+
+.bg-warning {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-warning-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.text-warning {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-warning-rgb), var(--bs-text-opacity)) !important;
+}
+
+.border-warning {
+  --bs-border-opacity: 1;
+  border-color: rgba(var(--bs-warning-rgb), var(--bs-border-opacity)) !important;
+}
+
+/* Danger Color Styles */
+.btn-danger {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #a0522d;
+  --bs-btn-border-color: #a0522d;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #854326;
+  --bs-btn-hover-border-color: #753a21;
+  --bs-btn-focus-shadow-rgb: 160, 82, 45;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #753a21;
+  --bs-btn-active-border-color: #65321c;
+}
+
+.bg-danger {
+  --bs-bg-opacity: 1;
+  background-color: rgba(var(--bs-danger-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.text-danger {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-danger-rgb), var(--bs-text-opacity)) !important;
+}
+
+.border-danger {
+  --bs-border-opacity: 1;
+  border-color: rgba(var(--bs-danger-rgb), var(--bs-border-opacity)) !important;
+}
+
+/* Navbar Styles */
+.navbar-dark.bg-primary {
+  background-color: #6B8E23 !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #fff !important;
+}
+
+.navbar-dark .navbar-brand {
+  color: #fff !important;
+}
+
+/* Alert Styles for better text visibility */
+.alert-success {
+  --bs-alert-color: #1e3118;
+  --bs-alert-bg: var(--bs-success-bg-subtle);
+  --bs-alert-border-color: var(--bs-success-border-subtle);
+}
+
+.alert-info {
+  --bs-alert-color: #243732;
+  --bs-alert-bg: var(--bs-info-bg-subtle);
+  --bs-alert-border-color: var(--bs-info-border-subtle);
+}
+
+.alert-warning {
+  --bs-alert-color: #4a3605;
+  --bs-alert-bg: var(--bs-warning-bg-subtle);
+  --bs-alert-border-color: var(--bs-warning-border-subtle);
+}
+
+.alert-danger {
+  --bs-alert-color: #402112;
+  --bs-alert-bg: var(--bs-danger-bg-subtle);
+  --bs-alert-border-color: var(--bs-danger-border-subtle);
+}
+
