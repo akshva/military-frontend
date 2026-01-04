@@ -28,13 +28,13 @@ function Login({ setToken, setUser }) {
     } catch (err) {
       console.error('Login error:', err);
       if (err.code === 'ERR_NETWORK' || err.message?.includes('Network Error')) {
-        setError('Cannot connect to server. Please check your network connection and ensure the backend is running.');
+        setError('Cannot connect to server. Please ensure the backend is running on http://localhost:5000');
       } else if (err.response?.data?.message) {
         setError(err.response.data.message);
       } else if (err.response?.data?.error) {
         setError(err.response.data.error);
       } else {
-        setError('Login failed. Please check your credentials and try again.');
+        setError('Login failed. Please check your credentials and ensure the backend server is running.');
       }
     } finally {
       setLoading(false);
